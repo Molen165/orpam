@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semua Organisasi - ORPAM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main>
+    <section class="hero">
+      <h1>Semua organisasi</h1>
+      <input type="text" id="cari" class="kolom-cari" placeholder="Cari nama organisasi" oninput="filterData()">
+
+      <div class="kategori">
+        <button class="chip aktif" onclick="pilihKategori('Semua', this)">Semua</button>
+        <button class="chip" onclick="pilihKategori('Lembaga', this)">Lembaga</button>
+        <button class="chip" onclick="pilihKategori('Seni', this)">Seni</button>
+        <button class="chip" onclick="pilihKategori('Olahraga', this)">Olahraga</button>
+        <button class="chip" onclick="pilihKategori('Akademik', this)">Akademik</button>
+        <button class="chip" onclick="pilihKategori('Kerohanian', this)">Kerohanian</button>
+      </div>
+      <p class="jumlah" id="jumlah"></p>
+    </section>
+
+    <div class="dinding" id="daftar"></div>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,409 @@
+:root {
+  --tembok: #d9dad6;
+  --biru: #1b2bb5;
+  --kuning: #ffe14d;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background-color: var(--tembok);
+  font-family: 'Karla', sans-serif;
+  line-height: 1.5;
+  color: #202124;
+}
+
+h1, h2, h3 {
+  font-family: 'Big Shoulders Display', Impact, sans-serif;
+  color: var(--biru);
+  line-height: 1;
+}
+
+/* ===== Navbar & footer ===== */
+.navbar {
+  background-color: var(--biru);
+  padding: 15px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Big Shoulders Display', Impact, sans-serif;
+  font-size: 28px;
+  color: white;
+  text-decoration: none;
+}
+
+.logo img {
+  height: 40px;
+  background-color: white;
+  padding: 3px;
+  border-radius: 50%;
+}
+
+.navbar nav a {
+  color: white;
+  margin-left: 20px;
+}
+
+.footer {
+  background-color: var(--biru);
+  color: white;
+  padding: 25px 40px;
+  margin-top: 40px;
+}
+
+/* ===== Isi halaman ===== */
+main {
+  padding: 0 40px;
+}
+
+.hero {
+  padding: 60px 0 20px 0;
+}
+
+.hero h1 {
+  font-size: 80px;
+  max-width: 800px;
+}
+
+.hero p {
+  margin: 15px 0;
+  max-width: 600px;
+}
+
+main h2 {
+  font-size: 40px;
+  margin: 30px 0 15px 0;
+}
+
+.tombol {
+  display: inline-block;
+  background-color: var(--biru);
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+button.tombol {
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.kembali {
+  display: inline-block;
+  margin-top: 25px;
+  color: var(--biru);
+  font-weight: bold;
+}
+
+/* ===== Statistik ===== */
+.statistik {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.stat {
+  background-color: white;
+  padding: 20px 30px;
+  min-width: 160px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+.stat h3 {
+  font-size: 64px;
+}
+
+/* ===== Pencarian & kategori ===== */
+.kolom-cari {
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+  border: 2px solid var(--biru);
+  background-color: var(--kuning);
+  font-size: 16px;
+  font-family: inherit;
+  margin-top: 15px;
+}
+
+.kategori {
+  margin-top: 15px;
+}
+
+.chip {
+  border: 2px solid var(--biru);
+  background-color: transparent;
+  color: var(--biru);
+  padding: 5px 15px;
+  margin: 0 5px 5px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.chip.aktif {
+  background-color: var(--biru);
+  color: white;
+}
+
+.jumlah {
+  font-weight: bold;
+}
+
+/* ===== Dinding brosur ===== */
+.dinding {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 35px 25px;
+  padding: 25px 0 40px 0;
+}
+
+.flyer {
+  position: relative;
+  background-color: white;
+  padding: 30px 20px 20px 20px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+.flyer:nth-child(odd) {
+  transform: rotate(-1deg);
+}
+.flyer:nth-child(even) {
+  transform: rotate(1deg);
+}
+
+/* Selotip di atas brosur dan kertas detail */
+.flyer::before,
+.teks::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  width: 70px;
+  height: 22px;
+  margin-left: -35px;
+  background-color: rgba(255, 225, 77, 0.85);
+  transform: rotate(-3deg);
+}
+
+.flyer h3 {
+  font-size: 56px;
+}
+
+.kat {
+  display: inline-block;
+  border: 1.5px solid var(--biru);
+  color: var(--biru);
+  padding: 0 8px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.nama {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.buka {
+  display: inline-block;
+  background-color: var(--kuning);
+  padding: 0 6px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.flyer .tombol {
+  margin-top: 15px;
+}
+
+.kosong {
+  grid-column: 1 / -1;
+}
+
+/* ===== Halaman detail ===== */
+.detail-judul {
+  padding: 20px 0 30px 0;
+}
+
+.detail-judul h1 {
+  font-size: 80px;
+  margin: 10px 0;
+}
+
+.detail-isi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.teks {
+  position: relative;
+  flex: 2;
+  min-width: 280px;
+  background-color: white;
+  padding: 35px 30px 25px 30px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+.info {
+  flex: 1;
+  min-width: 240px;
+  background-color: var(--kuning);
+  padding: 25px 20px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+  transform: rotate(1deg);
+}
+
+.teks h3,
+.info h3 {
+  font-size: 30px;
+  margin: 22px 0 8px 0;
+}
+
+.teks h3:first-child,
+.info h3:first-child {
+  margin-top: 0;
+}
+
+.teks ul,
+.info ul {
+  padding-left: 20px;
+}
+
+.teks li {
+  margin-bottom: 6px;
+}
+
+.info .tombol {
+  margin-top: 20px;
+}
+
+/* ===== Tabel ===== */
+.tabel-bungkus {
+  overflow-x: auto;
+  margin: 8px 0 10px 0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: white;
+}
+
+th {
+  background-color: var(--biru);
+  color: white;
+  text-align: left;
+}
+
+th, td {
+  padding: 8px 12px;
+  border: 1px solid #bbb;
+}
+
+/* ===== Cara bergabung ===== */
+.langkah {
+  max-width: 700px;
+  padding-left: 22px;
+}
+
+.langkah li {
+  margin-bottom: 10px;
+}
+
+.formulir {
+  background-color: white;
+  padding: 25px;
+  max-width: 560px;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+.formulir label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.formulir input,
+.formulir select,
+.formulir textarea {
+  width: 100%;
+  padding: 9px;
+  border: 2px solid var(--biru);
+  font-size: 16px;
+  font-family: inherit;
+  margin-top: 4px;
+}
+
+.formulir .tombol {
+  margin-top: 18px;
+}
+
+.pesan {
+  margin-top: 12px;
+  font-weight: bold;
+}
+.galat {
+  color: #b00020;
+}
+.sukses {
+  color: #1a7f37;
+}
+
+.faq {
+  background-color: white;
+  max-width: 700px;
+  margin-bottom: 10px;
+}
+
+.faq button {
+  width: 100%;
+  text-align: left;
+  padding: 12px 15px;
+  background: none;
+  border: 2px solid var(--biru);
+  color: var(--biru);
+  font-weight: bold;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.jawaban {
+  display: none;
+  padding: 12px 15px;
+}
+
+.jawaban.tampil {
+  display: block;
+}
+
+/* ===== Layar kecil (HP) ===== */
+@media (max-width: 600px) {
+  .navbar, main, .footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .hero h1 {
+    font-size: 48px;
+  }
+  .detail-judul h1 {
+    font-size: 44px;
+  }
+  .navbar nav a {
+    margin: 0 15px 0 0;
+  }
+}

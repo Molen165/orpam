@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cara Bergabung - ORPAM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar"></header>
+
+  <main>
+    <section class="hero">
+      <h1>Cara bergabung</h1>
+      <p>Bergabung ke organisasi itu gampang. Ikuti empat langkah ini.</p>
+    </section>
+
+    <ol class="langkah">
+      <li><strong>Pilih organisasi.</strong> Lihat halaman Organisasi, baca profil dan kegiatannya.</li>
+      <li><strong>Cek syarat dan jadwal.</strong> Setiap organisasi punya syarat bergabung dan jadwal kegiatan sendiri.</li>
+      <li><strong>Isi formulir.</strong> Lengkapi formulir di bawah. Hanya organisasi yang pendaftarannya dibuka yang bisa dipilih.</li>
+      <li><strong>Ikuti seleksi.</strong> Pengurus akan menghubungi kamu untuk tahap berikutnya.</li>
+    </ol>
+
+    <section>
+      <h2>Formulir pendaftaran</h2>
+      <form class="formulir" id="formDaftar" onsubmit="return kirimForm()">
+        <label for="nama">Nama lengkap</label>
+        <input type="text" id="nama">
+
+        <label for="nim">NIM</label>
+        <input type="text" id="nim" placeholder="Contoh: 202310001">
+
+        <label for="email">Email</label>
+        <input type="text" id="email" placeholder="nama@email.com">
+
+        <label for="pilihanOrg">Organisasi yang dituju</label>
+        <select id="pilihanOrg"></select>
+
+        <label for="alasan">Alasan bergabung (minimal 20 karakter)</label>
+        <textarea id="alasan" rows="4"></textarea>
+
+        <button class="tombol" type="submit">Kirim pendaftaran</button>
+        <p class="pesan" id="pesan"></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Pertanyaan umum</h2>
+      <div class="faq">
+        <button onclick="bukaFaq(this)">Apakah boleh ikut lebih dari satu organisasi?</button>
+        <p class="jawaban">Boleh, selama jadwalnya tidak bentrok dan kuliah tetap jadi prioritas.</p>
+      </div>
+      <div class="faq">
+        <button onclick="bukaFaq(this)">Apakah mahasiswa semester awal boleh daftar?</button>
+        <p class="jawaban">Boleh. Sebagian besar organisasi justru membuka pendaftaran untuk mahasiswa baru.</p>
+      </div>
+      <div class="faq">
+        <button onclick="bukaFaq(this)">Apakah ada biaya pendaftaran?</button>
+        <p class="jawaban">Umumnya tidak ada. Beberapa organisasi punya iuran kas yang jumlahnya disepakati bersama.</p>
+      </div>
+      <div class="faq">
+        <button onclick="bukaFaq(this)">Bagaimana kalau pendaftaran ditutup?</button>
+        <p class="jawaban">Pantau kontak organisasinya. Biasanya pendaftaran dibuka lagi tiap awal semester.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
